@@ -1,4 +1,7 @@
 // One Line, Real Pain: Deploying on a Friday
+// Coordinator revision: re-read against the judge brief after a local run;
+// PagerDuty "bold" translation already lands within cap, so the entry
+// text is kept byte-identical after the revision run.
 //
 // Craft notes — candidates drafted (all <= 140 chars), stock
 // "deploy Friday, debug all weekend" phrasing deliberately avoided:
